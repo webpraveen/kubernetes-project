@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CyberOps - IT Institute</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap');
+
+        /* Reset & base */
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #0e0f14;
+            color: #ccc;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #12141a, #1f222b);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px;
+            box-shadow: 0 0 15px #00ffff44;
+            border-radius: 12px;
+        }
+        .logo img {
+            height: 70px;
+            filter: brightness(120%);
+        }
+        .logo-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.4rem;
+            color: #00ffff;
+            letter-spacing: 3px;
+            user-select: none;
+            margin-left: 15px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+        nav ul li a {
+            color: #00ffff;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #00b8b8;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1471&q=80') no-repeat center center/cover;
+            color: #00ffff;
+            text-shadow: 0 0 12px #00ffffaa;
+            border-radius: 12px;
+            box-shadow: 0 0 25px #00ffff77;
+            margin-bottom: 60px;
+        }
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+        .hero button {
+            background: #00ffff;
+            border: none;
+            color: #0e0f14;
+            font-weight: bold;
+            font-size: 1.2rem;
+            padding: 15px 45px;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px #00ffffcc;
+            transition: background 0.3s;
+        }
+        .hero button:hover {
+            background: #00b8b8;
+            box-shadow: 0 6px 20px #00b8b8cc;
+        }
+
+        /* Courses Section */
+        .courses {
+            padding: 20px 0 60px;
+        }
+        .section-title {
+            text-align: center;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8rem;
+            color: #00ffff;
+            margin-bottom: 50px;
+        }
+        .course-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+        .course-card {
+            background: #1f222b;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #00ffff33;
+            padding: 20px;
+            transition: box-shadow 0.3s;
+        }
+        .course-card:hover {
+            box-shadow: 0 0 25px #00ffffaa;
+        }
+        .course-card h3 {
+            color: #00ffff;
+            font-family: 'Orbitron', sans-serif;
+            margin-bottom: 15px;
+        }
+        .course-card p {
+            font-size: 0.95rem;
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+        .course-card button {
+            background: #00ffff;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            color: #0e0f14;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .course-card button:hover {
+            background: #00b8b8;
+        }
+
+        /* Footer */
+        footer {
+            background: #12141a;
+            color: #444;
+            text-align: center;
+            padding: 25px 10px;
+            font-size: 0.9rem;
+            user-select: none;
+        }
+        footer a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="container">
+        <div class="logo" style="display: flex; align-items: center;">
+            <img src="https://i.imgur.com/yaaWKN8.png" alt="CyberOps Logo" />
+            <div class="logo-text">CYBEROPS</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero container">
+        <h1>Welcome to CyberOps</h1>
+        <p>Your premier IT institute offering specialized courses in Cybersecurity, Networking, Programming, and more. Unlock your IT potential with expert instructors and cutting-edge curriculum.</p>
+        <button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Explore Courses</button>
+    </section>
+
+    <section class="courses container" id="courses">
+        <h2 class="section-title">Our IT Courses</h2>
+        <div class="course-list">
+            <div class="course-card">
+                <h3>Cybersecurity Fundamentals</h3>
+                <p>Learn about network security, ethical hacking, and protecting systems from cyber threats.</p>
+                <button>Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Full Stack Web Development</h3>
+                <p>Master front-end and back-end development technologies and build dynamic web applications.</p>
+                <button>Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Data Science & Analytics</h3>
+                <p>Analyze data, build models, and gain insights using statistical and machine learning techniques.</p>
+                <button>Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Cloud Computing</h3>
+                <p>Understand cloud services, deployment models, and architecture for modern IT environments.</p>
+                <button>Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Networking Essentials</h3>
+                <p>Get certified in networking concepts, protocols, and hands-on network management.</p>
+                <button>Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Programming with Python</h3>
+                <p>Learn Python programming basics, scripting, and application development.</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="about" style="margin-bottom: 60px;">
+        <h2 class="section-title">About CyberOps</h2>
+        <p style="max-width: 900px; margin: 0 auto; color: #bbb; font-size: 1.1rem;">
+            CyberOps is an advanced IT institute dedicated to empowering students with the skills needed in today's digital age. Our curriculum is designed to cover all major IT domains including cybersecurity, programming, data science, networking, cloud computing, and more. With experienced instructors and real-world lab environments, we prepare you for the demanding IT job market.
+        </p>
+    </section>
+
+    <section class="container" id="contact" style="margin-bottom: 80px;">
+        <h2 class="section-title">Contact Us</h2>
+        <form style="max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+            <input type="text" placeholder="Full Name" required style="padding: 12px; border-radius: 8px; border: none;"/>
+            <input type="email" placeholder="Email Address" required style="padding: 12px; border-radius: 8px; border: none;"/>
+            <textarea placeholder="Your Message" rows="5" required style="padding: 12px; border-radius: 8px; border: none;"></textarea>
+            <button type="submit" style="background: #00ffff; color: #0e0f14; padding: 15px; border: none; border-radius: 30px; font-weight: bold; cursor: pointer;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2024 CyberOps IT Institute | <a href="mailto:contact@cyberops.com">contact@cyberops.com</a>
+    </footer>
+</body>
+</html>
